@@ -16,7 +16,7 @@ api.subdominio.online
 
 **[3] SUBIR EL CODIGO A GITHUB**
 Para ganar tiempo te comparto el codigo fuente del sistema whaticket (software libre) y desde mi perfil de github puedas ejecutarlo
-link: https://github.com/leopoldohuacasiv/waticketsaas.git
+link: https://github.com/mundo77acosta/Whaticket.git
 
 **[4] INICIAR INSTALACION (UBUNTO)**
 - Acceder al servidor VPS
@@ -33,7 +33,7 @@ presiona solo enter, sin responder nada
 sudo apt install -y git && git clone https://github.com/weliton2k/instalador-whaticket-main-v.10.0.1.git && sudo chmod -R 777 instalador-whaticket-main-v.10.0.1 && cd instalador-whaticket-main-v.10.0.1 && sudo ./install_primaria
 * Ingresa valor "0" = Instalación
 * Ingresa nombre de la base de datos = tubasededatos
-* Ingresa el link del codigo fuente github = https://github.com/leopoldohuacasiv/waticketsaas.git
+* Ingresa el link del codigo fuente github = https://github.com/mundo77acosta/Whaticket.git
 * Ingresa el sub dominio app = app.subdominio.com
 * Ingresa el sub dominio api = api.subdominio.com
 * Número de Usuarios = 999
@@ -49,4 +49,4 @@ sudo apt install -y git && git clone https://github.com/weliton2k/instalador-wha
 * Ingresa contraseña: 123456
 
 #Fin de secuencia de instalación
-17.12.2024
+04.11.2025
